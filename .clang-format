@@ -1,0 +1,32 @@
+BasedOnStyle: LLVM
+
+# Indentation (matches VESC_F4: 4 spaces, no tabs)
+IndentWidth: 4
+TabWidth: 4
+ContinuationIndentWidth: 4
+UseTab: Never
+
+# Braces (matches VESC_F4 & CLion Default.xml: END_OF_LINE / Attach)
+BreakBeforeBraces: Attach
+AllowShortIfStatementsOnASingleLine: WithoutElse
+AllowShortBlocksOnASingleLine: Empty
+AllowShortFunctionsOnASingleLine: Empty
+
+# Switch / case (matches CLion Default.xml: INDENT_CASE_FROM_SWITCH = true)
+IndentCaseLabels: true
+IndentCaseBlocks: false
+
+# Comments (matches CLion Default.xml: INT_ALIGN_COMMENTS = true)
+AlignTrailingComments:
+  Kind: Always
+  OverEmptyLines: 0
+
+# Line length & wrapping
+ColumnLimit: 120
+
+# Keep embedded C header order untouched
+SortIncludes: Never
+
+# Pointers & spaces
+PointerAlignment: Left
+SpaceBeforeParens: ControlStatements
