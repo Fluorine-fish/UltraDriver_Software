@@ -214,7 +214,7 @@ void ADC_IRQHandler(void)
   HAL_ADC_IRQHandler(&hadc1);
   HAL_ADC_IRQHandler(&hadc2);
   /* USER CODE BEGIN ADC_IRQn 1 */
-    SysApp_AdcCallback();
+    SysApp_AdcInjectedComplete_Callback();
   /* USER CODE END ADC_IRQn 1 */
 }
 
@@ -228,7 +228,7 @@ void TIM1_UP_IRQHandler(void)
   /* USER CODE END TIM1_UP_IRQn 0 */
   HAL_TIM_IRQHandler(&htim1);
   /* USER CODE BEGIN TIM1_UP_IRQn 1 */
-    SysApp_Timer1Callback();
+    SysApp_AdcInjectedStart_Callback();
   /* USER CODE END TIM1_UP_IRQn 1 */
 }
 
@@ -256,7 +256,7 @@ void ADC3_IRQHandler(void)
   /* USER CODE END ADC3_IRQn 0 */
   HAL_ADC_IRQHandler(&hadc3);
   /* USER CODE BEGIN ADC3_IRQn 1 */
-    SysApp_AdcCallback();
+    SysApp_AdcInjectedComplete_Callback();
   /* USER CODE END ADC3_IRQn 1 */
 }
 

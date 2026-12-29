@@ -9,4 +9,9 @@
 #ifndef ULTRADRIVERH7_DRIVERAPP_H
 #define ULTRADRIVERH7_DRIVERAPP_H
 
+#include "BspTimer.h"
+#include "BspAdc.h"
+
+void DriverApp_CtrlFastLoop(void);
+
 #endif // ULTRADRIVERH7_DRIVERAPP_H

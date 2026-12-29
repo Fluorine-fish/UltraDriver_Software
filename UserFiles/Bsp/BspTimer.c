@@ -8,6 +8,8 @@
 */
 #include "BspTimer.h"
 
+BspTimer_s Timer = {};
+
 static float dutyClamp(float duty) {
     if (duty < BSP_PWM_MIN_DUTY) return (BSP_PWM_MIN_DUTY);
     if (duty > BSP_PWM_MAX_DUTY) return (BSP_PWM_MAX_DUTY);

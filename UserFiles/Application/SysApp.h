@@ -10,10 +10,12 @@
 #define ULTRADRIVERH7_SYSAPP_H
 
 #include "BspTimer.h"
+#include "BspAdc.h"
+#include "DriverApp.h"
 
 void SysApp_Init(void);
-void SysApp_Timer1Callback(void);
 void SysApp_Timer2Callback(void);
-void SysApp_AdcCallback(void);
+void SysApp_AdcInjectedStart_Callback(void);
+void SysApp_AdcInjectedComplete_Callback(void);
 
 #endif // ULTRADRIVERH7_SYSAPP_H
