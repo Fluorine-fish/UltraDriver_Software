@@ -17,6 +17,8 @@ void SysApp_Init(void) {
     BspTimer_Init(&Timer, APP_PWM_FREQ_KHZ);
 
     while (!Adc.is_calibrated) {} // 等待Adc校准
+
+    DriverApp_Init();
     BspTimer_EnablePwm(&Timer);
 }
 

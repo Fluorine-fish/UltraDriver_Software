@@ -46,10 +46,15 @@ file(GLOB_RECURSE UserFiles
     "./UserFiles/*.c"
 )
 
+file(GLOB_RECURSE FocCore
+    "./UserFiles/FocCore/Src/*.c"
+)
+
 # Add sources to executable
 target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     # Add user sources here
     ${UserFiles}
+    ${FocCore}
 )
 
 # Add include paths
@@ -57,6 +62,8 @@ target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
     # Add user defined include paths
     ./UserFiles/Bsp
     ./UserFiles/Application
+
+    ./UserFiles/FocCore/Inc
 )
 
 # Add project symbols (macros)
